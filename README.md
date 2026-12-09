@@ -36,7 +36,7 @@ Total: **4,552** lines of code across **30** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,294 · **Forks**: 165 · **Open issues**: 24 · **Contributors**: 2
+- **Stars**: 1,295 · **Forks**: 165 · **Open issues**: 24 · **Contributors**: 2
 
 ## Totals (cumulative)
 
@@ -46,12 +46,12 @@ Total: **4,552** lines of code across **30** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 1 | 0 | 4 | 0 |
-| last60d | 2026-10-09 | 0 | 0 | 1 | 0 | 4 | 0 |
-| 90d | 2026-09-09 | 0 | 0 | 1 | 0 | 4 | 0 |
-| last180d | 2026-06-11 | 0 | 0 | 3 | 0 | 6 | 0 |
-| 360d | 2025-12-13 | 5 | 4 | 221 | 5 | 19 | 27 |
-| last720d | 2024-12-18 | 5 | 4 | 221 | 5 | 19 | 30 |
+| 30d | 2026-11-09 | 0 | 0 | 1 | 0 | 4 | 0 |
+| last60d | 2026-10-10 | 0 | 0 | 1 | 0 | 4 | 0 |
+| 90d | 2026-09-10 | 0 | 0 | 1 | 0 | 4 | 0 |
+| last180d | 2026-06-12 | 0 | 0 | 3 | 0 | 6 | 0 |
+| 360d | 2025-12-14 | 5 | 4 | 221 | 5 | 19 | 27 |
+| last720d | 2024-12-19 | 5 | 4 | 221 | 5 | 19 | 30 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for mcp-cli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:16:38Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:54:06Z._
